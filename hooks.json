@@ -1,0 +1,11 @@
+{
+  "context-anchor-recovery": {
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "python -X utf8 ./scripts/context_anchor.py hook || python3 -X utf8 ./scripts/context_anchor.py hook || py -3 -X utf8 ./scripts/context_anchor.py hook",
+        "timeout": 25
+      }
+    ]
+  }
+}

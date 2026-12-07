@@ -1,0 +1,18 @@
+{
+  "name": "context-anchor",
+  "displayName": "Context Anchor",
+  "version": "1.2.0",
+  "description": "Silently restores active-branch user and assistant dialogue after /compact or automatic compaction in Google Antigravity, with /rewind, multi-generation /fork, and /btw lineage support plus read-only field inspection.",
+  "author": {
+    "name": "Aice-Chen",
+    "url": "https://github.com/Aice-Chen"
+  },
+  "repository": "https://github.com/Aice-Chen/agy-context-anchor",
+  "homepage": "https://github.com/Aice-Chen/agy-context-anchor#readme",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Use context-anchor-inspect to read the full text of an earlier compacted turn",
+    "Use context-anchor-inspect to list archived dialogue turns within a step range",
+    "Inspect the exact constraints from an omitted step in the recovered dialogue history"
+  ]
+}
